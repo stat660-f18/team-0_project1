@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_frpm_data_analysis",
+  "source_file": "STAT6250-02_s17-team-0_project1_data_analysis_by_IL.sas",
+  "source_blob_sha": "3058e246360f134bfff1b970c8b56380dade27da",
+  "source_commit": "36c3779546c34ffe86a2f7f05436c776ec62cc58",
+  "notes": "Adapts the three research-question blocks (top-20 district PROC PRINT, charter-school PROC MEANS five-number summary, enrollment x FRPM PROC FREQ cross-tab) unmodified, same titles/rationales; substitutes the %include of the data-prep file and the OS 'cd' trick with a 16-row inline DATALINES sample of FRPM1516_analytic_file (District_Name/Charter_School/Enrollment_K12/Percent_Eligible_FRPM_K12) in the same shape the data-prep script produces."
+}

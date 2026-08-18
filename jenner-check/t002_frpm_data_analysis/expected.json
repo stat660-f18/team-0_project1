@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-18T22:55:00Z",
+  "_captured_run_id": "r_9d2f1ea10c9e430982e331db3554241c",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote FRPM1516_analytic_file (16 rows, 4 columns).",
+    "NOTE: Output dataset FRPM1516_analytic_file_temp has 10 observations and 5 variables.",
+    "NOTE: PROC PRINT completed: 10 observations printed, 1 variables",
+    "NOTE: PROC MEANS statement used.",
+    "NOTE: PROC FREQ statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

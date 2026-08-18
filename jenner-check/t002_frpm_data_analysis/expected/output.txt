@@ -1,0 +1,53 @@
+Research Question: What are the top twenty districts with the highest mean values of "Percent (%) Eligible FRPM (K-12)"?
+Rationale: This should help identify the school districts in the most need of outreach based upon child poverty levels.
+
+
+                     District_Name  Percent_Eligible_FRPM_K12
+----------------------------------  -------------------------
+Emery Unified                                          0.7209
+Alameda County Office of Education                     0.6251
+Berkeley Unified                                       0.5055
+Alameda Unified                                       0.46545
+Hayward Unified                                          0.42
+                                                   0.41814375
+Castro Valley Unified                                  0.3939
+Albany City Unified                                   0.36635
+Fremont Unified                                        0.1433
+Dublin Unified                                         0.1302
+
+Research Question: How does the distribution of "Percent (%) Eligible FRPM (K-12)" for charter schools compare to that of non-charter schools?
+Rationale: This would help inform whether outreach based upon child poverty levels should be provided to charter schools.
+
+                                                  The MEANS Procedure
+
+                                     Analysis Variable : Percent_Eligible_FRPM_K12
+
+                           N
+       Charter_School    Obs        Minimum      Lower Quartile         Median      Upper Quartile        Maximum
+       ----------------------------------------------------------------------------------------------------------
+       N                  12      0.1302000           0.1615000      0.3388000           0.5952500      0.7344000
+       N/A                 2      0.3900000           0.3900000      0.4200000           0.4500000      0.4500000
+       Y                   2      0.5627000           0.5627000      0.6251000           0.6875000      0.6875000
+       ----------------------------------------------------------------------------------------------------------
+
+           Research Question: Can "Enrollment (K-12)" be used to predict "Percent (%) Eligible FRPM (K-12)"?
+Rationale: This would help determine whether outreach based upon child poverty levels should be provided to smaller schools.
+
+                                                   The FREQ Procedure
+
+Table of Enrollment_K12 by Percent_Eligible_FRPM_K12
+
+Frequency
+
+Enrollment_K12 |   Q1 FRPM |   Q2 FRPM |   Q3 FRPM |      Total
+---------------+-----------+-----------+-----------+-----------
+Q1 Enrollment  |         1 |         1 |         3 |          5
+---------------+-----------+-----------+-----------+-----------
+Q2 Enrollment  |         1 |         4 |         0 |          5
+---------------+-----------+-----------+-----------+-----------
+Q3 Enrollment  |         1 |         2 |         0 |          3
+---------------+-----------+-----------+-----------+-----------
+Q4 Enrollment  |         3 |         0 |         0 |          3
+---------------+-----------+-----------+-----------+-----------
+Total          |         6 |         7 |         3 |         16
+
