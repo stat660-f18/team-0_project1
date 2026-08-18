@@ -1,0 +1,13 @@
+
+                     District_Name  _TYPE_  _FREQ_  _STAT_  Percent_Eligible_FRPM_K12
+----------------------------------  ------  ------  ------  -------------------------
+Alameda County Office of Education       1       2  MEAN                      0.74805
+Emery Unified                            1       1  MEAN                       0.7209
+Berkeley Unified                         1       2  MEAN                       0.5055
+Alameda Unified                          1       2  MEAN                      0.46545
+                                         0      14  MEAN                 0.4354428571
+Castro Valley Unified                    1       2  MEAN                       0.3939
+Albany City Unified                      1       2  MEAN                      0.36635
+Fremont Unified                          1       2  MEAN                       0.1433
+Dublin Unified                           1       1  MEAN                       0.1302
+

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_frpm_data_preparation",
+  "source_file": "STAT6250-02_s17-team-0_project1_data_preparation.sas",
+  "source_blob_sha": "d077290a9823a03a9376c5952edaef96bfa86932",
+  "source_commit": "36c3779546c34ffe86a2f7f05436c776ec62cc58",
+  "notes": "Adapts the FRPM data-prep script: keeps the two PROC FORMAT bins, the composite-key PROC SORT nodupkey check, the FRPM1516_analytic_file build, and the per-district PROC MEANS/SORT unmodified; substitutes the PROC HTTP + PROC IMPORT pull of the live CDE.ca.gov xls with 14 inline DATALINES rows carrying the same 28-column schema as the real frpm1516-edited.xls shipped in the repo (verified via xlrd against the actual workbook)."
+}

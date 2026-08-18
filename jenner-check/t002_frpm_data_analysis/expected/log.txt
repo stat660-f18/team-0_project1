@@ -1,0 +1,35 @@
+NOTE: Option OBS changed to 100.
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT Enrollment_K12_bins defined (4 ranges).
+NOTE: FORMAT Percent_Eligible_FRPM_K12_bins defined (4 ranges).
+NOTE: DATA FRPM1516_analytic_file
+
+NOTE: Processing inline DATALINES (16 lines)
+
+NOTE: Read 16 rows from DATALINES.
+NOTE: Wrote FRPM1516_analytic_file (16 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: Output dataset FRPM1516_analytic_file_temp has 10 observations and 5 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC SORT data=FRPM1516_analytic_file_temp
+
+NOTE: Read 10 rows from FRPM1516_analytic_file_temp.
+NOTE: Wrote FRPM1516_analytic_file_temp (10 rows, 5 columns).
+NOTE: PROC SORT statement used.
+NOTE: Option TITLE changed to Research Question: What are the top twenty districts with the highest mean values of "Percent (%) Eligible FRPM (K-12)"?.
+NOTE: Option TITLE2 changed to Rationale: This should help identify the school districts in the most need of outreach based upon child poverty levels..
+NOTE: PROC PRINT data=FRPM1516_analytic_file_temp
+
+NOTE: PROC PRINT completed: 10 observations printed, 1 variables
+NOTE: Option TITLE changed to Research Question: How does the distribution of "Percent (%) Eligible FRPM (K-12)" for charter schools compare to that of non-charter schools?.
+NOTE: Option TITLE2 changed to Rationale: This would help inform whether outreach based upon child poverty levels should be provided to charter schools..
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: Option TITLE changed to Research Question: Can "Enrollment (K-12)" be used to predict "Percent (%) Eligible FRPM (K-12)"?.
+NOTE: Option TITLE2 changed to Rationale: This would help determine whether outreach based upon child poverty levels should be provided to smaller schools..
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.

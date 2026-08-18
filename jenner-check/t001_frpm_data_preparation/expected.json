@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-18T22:55:00Z",
+  "_captured_run_id": "r_a5d48acb7b8f410da98dae031aad6e7c",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: FORMAT Enrollment_K12_bins defined (4 ranges).",
+    "NOTE: FORMAT Percent_Eligible_FRPM_K12_bins defined (4 ranges).",
+    "NOTE: Wrote FRPM1516_raw (14 rows, 27 columns).",
+    "NOTE: Wrote FRPM1516_analytic_file (14 rows, 4 columns).",
+    "NOTE: Output dataset FRPM1516_analytic_file_temp has 9 observations and 5 variables."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
